@@ -5,7 +5,7 @@
 #     传入数字返回最值和平均值
 #     :param args: 不定长位置参数
 #     :return: 最大值,最小值,平均值
-#     """
+#     """  11
 #     max_data = max(args)
 #     min_data = min(args)
 #     avg_data = sum(args) / len(args)
